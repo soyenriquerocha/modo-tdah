@@ -4,9 +4,9 @@
   "description": "Le cambia la forma a la respuesta: la acción primero, pasos numerados, sin preámbulo, sin recap y sin despedida.",
   "author": {
     "name": "Enrique Rocha",
-    "url": "https://github.com/Hainrixz"
+    "url": "https://github.com/soyenriquerocha"
   },
   "homepage": "https://tododeia.com/community/modo-tdah-claude",
-  "repository": "https://github.com/Hainrixz/modo-tdah",
+  "repository": "https://github.com/soyenriquerocha/modo-tdah",
   "license": "MIT"
 }

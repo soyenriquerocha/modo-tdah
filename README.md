@@ -11,7 +11,7 @@ La diferencia real no es cosmética: las reglas 8 y 10 prohíben arranques y cie
 ## Instalación en Claude Code
 
 ```bash
-claude plugin marketplace add Hainrixz/modo-tdah
+claude plugin marketplace add soyenriquerocha/modo-tdah
 claude plugin install modo-tdah@modo-tdah
 ```
 
